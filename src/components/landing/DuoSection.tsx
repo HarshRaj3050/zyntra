@@ -48,7 +48,7 @@ export function DuoSection() {
             screenSrc="/landing/openDuo.png"
             coverSrc="/landing/closeDuo.png"
           />
-           <h3 className="absolute inset-x-0 bottom-15 z-10 text-center text-2xl text-white">
+           <h3 className="absolute inset-x-0 bottom-[5vw] lg:bottom-[3vw] z-10 text-center lg:text-2xl text-white">
           Manage Everything from One Dashboard
         </h3>
         </div>

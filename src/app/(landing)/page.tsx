@@ -1,6 +1,7 @@
 import { DuoSection } from "@/components/landing/DuoSection";
 import HeroSection from "@/components/landing/HeroSection";
 import Flowing from "@/components/landing/Flowing";
+import FreeTools from "@/components/landing/FreeTools";
 
 const HomePage = () => {
   return (
@@ -10,7 +11,7 @@ const HomePage = () => {
       </div>
 
       {/* Duo Section */}
-      <div className="h-dvh rounded-b-4xl ">
+      <div className="lg:h-dvh h-auto rounded-b-4xl ">
         <div className="flex h-auto lg:h-full w-full lg:flex-row flex-col-reverse">
           <div className="flex w-full lg:w-[60%] bg-blue-700">
             <DuoSection />
@@ -26,7 +27,9 @@ const HomePage = () => {
           </div>
         </div>
       </div>
-      <div className="h-dvh bg-[#0E0E0E] text-white ">Home page</div>
+      <div className="lg:h-dvh h-auto bg-[#0E0E0E] text-white ">
+        <FreeTools/>
+      </div>
     </>
   );
 };
