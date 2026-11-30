@@ -46,7 +46,7 @@ const Flowing = ({ className }: FlowingProps) => {
         magnet={0.25}
         followCursor={0.4}
         textColor="#ffffff"
-        bgColor="rgb(20, 71, 230)"
+        bgColor=""
         marqueeBgColor="rgb(59, 130, 246)"
         marqueeTextColor="#120F17"
         direction="left"

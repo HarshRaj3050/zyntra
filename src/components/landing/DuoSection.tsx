@@ -40,9 +40,9 @@ export function DuoSection() {
   return (
     <>
       <div className="relative">
-        <div ref={sectionRef} className="bg-blue-700 z-0 relative">
+        <div ref={sectionRef} className="z-0 relative">
           <GlassPhoneDuo
-            className="w-full max-w-4xl bg-blue-700"
+            className="w-full max-w-4xl"
             open={open}
             finish="star-white"
             screenSrc="/landing/openDuo.png"
