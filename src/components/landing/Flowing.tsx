@@ -47,7 +47,7 @@ const Flowing = ({ className }: FlowingProps) => {
         followCursor={0.4}
         textColor="#ffffff"
         bgColor=""
-        marqueeBgColor="rgb(59, 130, 246)"
+        marqueeBgColor="linear-gradient(90deg, rgba(59, 130, 246, 0) 0%, rgba(59, 130, 246, 1) 100%)"
         marqueeTextColor="#120F17"
         direction="left"
         duration={0.5}

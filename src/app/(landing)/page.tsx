@@ -13,27 +13,18 @@ const HomePage = () => {
       </div>
 
       {/* Duo Section */}
-      <div className="relative isolate lg:h-dvh h-auto overflow-hidden">
+      <div className="relative isolate lg:h-auto h-auto overflow-hidden ">
         <ShaderBackground className="absolute inset-0 z-0" />
-        <div className="relative z-10 flex h-auto lg:h-full w-full lg:flex-row flex-col-reverse">
-          <div className="flex w-full lg:w-[60%]">
-            <DuoSection />
-          </div>
-          <div className="flex h-full w-full lg:w-[40%] pt-10 lg:pt-0 flex-col items-center justify-center">
-            <h2 className="mb-4 w-full text-center text-5xl font-bold text-white">
-              Why Choose Zyntra?
-            </h2>
-            <h3 className="mb-3 text-lg text-white">
-              There are multiple ways to generate income.
-            </h3>
-            <Flowing className="z-10 w-full" />
-          </div>
+        <div className="lg:h-dvh h-[74vw] mt-0"></div>
+        <div className="absolute top-[70%] left-[50%] transform -translate-x-1/2 -translate-y-1/2 flex w-full lg:w-full justify-center">
+          
+          <DuoSection />
         </div>
       </div>
 
       {/* Free Tools Section */}
       <div className="lg:h-dvh h-auto bg-[#0E0E0E] text-white ">
-        <FreeTools/>
+        <FreeTools />
       </div>
 
       <div className="relative isolate min-h-screen lg:min-h-0 lg:h-dvh overflow-hidden text-white">

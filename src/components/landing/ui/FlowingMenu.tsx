@@ -120,7 +120,7 @@ function FlowingMenu({
   carryContent = false,
   textColor = '#ffffff',
   bgColor = '#120F17',
-  marqueeBgColor = '#ffffff',
+  marqueeBgColor="linear-gradient(90deg, rgba(59, 130, 246, 0) 0%, rgba(59, 130, 246, 1) 100%)",
   marqueeTextColor = '#120F17',
   borderColor = 'rgba(255, 255, 255, 0.14)',
   dividers = true,
@@ -675,7 +675,7 @@ function FlowingMenu({
               <div
                 className={BAND}
                 aria-hidden="true"
-                style={{ backgroundColor: marqueeBgColor, color: marqueeTextColor }}
+                style={{ background: marqueeBgColor, color: marqueeTextColor }}
                 ref={node => {
                   rows.current[index] = { ...rows.current[index], band: node };
                 }}
@@ -703,7 +703,7 @@ function FlowingMenu({
           className={FLOAT}
           aria-hidden="true"
           ref={floatRef}
-          style={{ backgroundColor: marqueeBgColor, color: marqueeTextColor }}
+          style={{ background: marqueeBgColor, color: marqueeTextColor }}
         >
           {[0, 1].map(slot => {
             const item = slots[slot] >= 0 ? items[slots[slot]] : null;

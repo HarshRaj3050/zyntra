@@ -1,5 +1,6 @@
 "use client";
 import { GlassPhoneDuo } from "@/components/glassyui/glass-phone-duo";
+import { motion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 
 export function DuoSection() {
@@ -23,7 +24,7 @@ export function DuoSection() {
           Math.min(bounds.bottom, window.innerHeight) - Math.max(bounds.top, 0),
         );
         const sectionVisible =
-          bounds.height > 0 && visibleHeight / bounds.height >= 0.7;
+          bounds.height > 0 && visibleHeight / bounds.height >= 0.6;
 
         if (sectionVisible) {
           if (scrollingDown) setOpen(true);
@@ -40,17 +41,33 @@ export function DuoSection() {
   return (
     <>
       <div className="relative">
-        <div ref={sectionRef} className="z-0 relative">
-          <GlassPhoneDuo
-            className="w-full max-w-4xl"
-            open={open}
-            finish="star-white"
-            screenSrc="/landing/openDuo.png"
-            coverSrc="/landing/closeDuo.png"
-          />
-           <h3 className="absolute inset-x-0 bottom-[5vw] lg:bottom-[3vw] z-10 text-center lg:text-2xl text-white">
-          Manage Everything from One Dashboard
-        </h3>
+        <div ref={sectionRef} className="z-0 relative flex justify-center items-center">
+          
+          <motion.h3
+            initial={{ opacity: 0, y: 40 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.7, ease: "easeInOut" }}
+            className="w-full z-10 text-center text-[4vw] lg:text-[4vw] text-white font-extrabold absolute top-[2vw] "
+          >
+            Manage Everything from One Dashboard
+          </motion.h3>
+          <motion.div
+            initial={{ opacity: 0, y: 48 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.8, delay: 0.25, ease: "easeInOut" }}
+            className="w-full max-w-7xl"
+          >
+            <GlassPhoneDuo
+              className="w-full max-w-7xl"
+              open={open}
+              finish="star-white"
+              screenSrc="/landing/openDuo.png"
+              coverSrc="/landing/closeDuo.png"
+            />
+          </motion.div>
+           
         </div>
        
       </div>
