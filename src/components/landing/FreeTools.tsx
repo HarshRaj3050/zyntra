@@ -90,7 +90,7 @@ const FreeTools = ({
       transition={{ duration: 0.7, ease: "easeInOut" }}
       className="flex flex-col justify-center h-full w-full pt-20"
     >
-      <div className="container mx-auto">
+      <div className="container mx-auto h-full">
         <div className="flex flex-col items-center gap-1 text-center">
           <h1 className="max-w-2xl text-lg font-semibold md:text-3xl">
             {heading}

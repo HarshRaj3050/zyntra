@@ -4,6 +4,8 @@ import Flowing from "@/components/landing/Flowing";
 import FreeTools from "@/components/landing/FreeTools";
 import { BackgroundBlue } from "@/components/landing/ui/Background-blue";
 import ShaderBackground from "@/components/landing/ui/ShaderBackground";
+import Card from "@/components/landing/Card";
+import { ScrollZoomSection } from "@/components/landing/ScrollZoomSection";
 
 const HomePage = () => {
   return (
@@ -12,26 +14,34 @@ const HomePage = () => {
         <HeroSection />
       </div>
 
-      {/* Duo Section */}
-      <div className="relative isolate lg:h-auto h-auto overflow-hidden ">
-        <ShaderBackground className="absolute inset-0 z-0" />
-        <div className="lg:h-dvh h-[74vw] mt-0"></div>
-        <div className="absolute top-[70%] left-[50%] transform -translate-x-1/2 -translate-y-1/2 flex w-full lg:w-full justify-center">
-          
-          <DuoSection />
-        </div>
+      <div>
+        <Card />
       </div>
+
+      {/* Flowing Section */}
+      <ScrollZoomSection>
+        <div className="flex flex-col items-center lg:px-[10vw] px-2 mt-[10vh] mb-5">
+          <h1 className="lg:text-6xl text-4xl font-bold text-center">
+            Monetize Your Creativity, Your Way
+          </h1>
+          <p className="text-center lg:text-lg text-md mt-4 text-gray-400 lg:px-10">
+            Turn your skills, knowledge, and creativity into valuable offerings.
+            Host exclusive meetings and webinars, sell digital products, offer
+            personalized packages, and build recurring income through
+            memberships—all in one place.
+          </p>
+        </div>
+
+        <Flowing />
+      </ScrollZoomSection>
 
       {/* Free Tools Section */}
-      <div className="lg:h-dvh h-auto bg-[#0E0E0E] text-white ">
-        <FreeTools />
-      </div>
-
-      <div className="relative isolate min-h-screen lg:min-h-0 lg:h-dvh overflow-hidden text-white">
-        <div className="absolute inset-0">
+      <div className="relative isolate h-auto lg:h-dvh  text-white">
+        <div className="absolute inset-0 h-full">
           <BackgroundBlue />
         </div>
-        <div className="relative z-10">.</div>
+
+        <FreeTools />
       </div>
     </>
   );

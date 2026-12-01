@@ -48,7 +48,7 @@ export function DuoSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.7, ease: "easeInOut" }}
-            className="w-full z-10 text-center text-[4vw] lg:text-[4vw] text-white font-extrabold absolute top-[2vw] "
+            className="md:w-full md:px-0 sm:text-5xl z-10 text-center text-4xl md:text-[5vw] lg:text-[4vw] text-black font-extrabold absolute top-[-10vw] md:top-[2vw] "
           >
             Manage Everything from One Dashboard
           </motion.h3>

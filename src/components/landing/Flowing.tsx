@@ -38,31 +38,31 @@ const Flowing = ({ className }: FlowingProps) => {
     },
   ];
   return (
-    <div className={className} style={{ height: "65dvh", position: "relative" }}>
-      <FlowingMenu
-        items={items}
-        speed={60}
-        stretch={0.6}
-        magnet={0.25}
-        followCursor={0.4}
-        textColor="#ffffff"
-        bgColor=""
-        marqueeBgColor="linear-gradient(90deg, rgba(59, 130, 246, 0) 0%, rgba(59, 130, 246, 1) 100%)"
-        marqueeTextColor="#120F17"
-        direction="left"
-        duration={0.5}
-        bandInset={0}
-        bandRadius={0}
-        carryContent={false}
-        dividers
-        dimInactive={false}
-        align="center"
-        showIndex={false}
-        showArrow={false}
-        imageShape="pill"
-        intro
-      />
-    </div>
+    <div style={{ height: '500px', position: 'relative' }}>
+  <FlowingMenu
+    items={items}
+    speed={60}
+    stretch={0.6}
+    magnet={0.25}
+    followCursor={0.4}
+    textColor="#ffffff"
+    bgColor="#0E0E0E"
+    marqueeBgColor="#ffffff"
+    marqueeTextColor="#120F17"
+    direction="left"
+    duration={0.5}
+    bandInset={0}
+    bandRadius={0}
+    carryContent={false}
+    dividers
+    dimInactive={false}
+    align="center"
+    showIndex={false}
+    showArrow={false}
+    imageShape="pill"
+    intro
+/>
+</div>
   );
 };
 

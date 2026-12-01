@@ -120,7 +120,7 @@ function FlowingMenu({
   carryContent = false,
   textColor = '#ffffff',
   bgColor = '#120F17',
-  marqueeBgColor="linear-gradient(90deg, rgba(59, 130, 246, 0) 0%, rgba(59, 130, 246, 1) 100%)",
+  marqueeBgColor = '#ffffff',
   marqueeTextColor = '#120F17',
   borderColor = 'rgba(255, 255, 255, 0.14)',
   dividers = true,
