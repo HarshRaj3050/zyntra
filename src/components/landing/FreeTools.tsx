@@ -1,9 +1,9 @@
 "use client";
 
 /* eslint-disable @next/next/no-img-element */
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@radix-ui/react-tabs";
 import { motion } from "framer-motion";
 import { Layout, Pointer, Zap } from "lucide-react";
+import { Tabs } from "radix-ui";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -97,21 +97,21 @@ const FreeTools = ({
           </h1>
           <p className="text-muted-foreground text-5xl font-extrabold">{description}</p>
         </div>
-        <Tabs defaultValue={tabs[0].value} className="mt-8">
-          <TabsList className="container flex flex-col items-center justify-center gap-4 sm:flex-row md:gap-10">
+        <Tabs.Root defaultValue={tabs[0].value} className="mt-8">
+          <Tabs.List className="container flex flex-col items-center justify-center gap-4 sm:flex-row md:gap-10">
             {tabs.map((tab) => (
-              <TabsTrigger
+              <Tabs.Trigger
                 key={tab.value}
                 value={tab.value}
                 className="flex items-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold text-muted-foreground data-[state=active]:bg-muted data-[state=active]:text-primary"
               >
                 {tab.icon} {tab.label}
-              </TabsTrigger>
+              </Tabs.Trigger>
             ))}
-          </TabsList>
+          </Tabs.List>
           <div className="mx-auto mt-2 max-w-6xl rounded-2xl bg-muted/70 p-6 lg:p-16">
             {tabs.map((tab) => (
-              <TabsContent
+              <Tabs.Content
                 key={tab.value}
                 value={tab.value}
               >
@@ -141,10 +141,10 @@ const FreeTools = ({
                     className="rounded-xl lg:w-[22vw] w-[40vh]"
                   />
                 </div>
-              </TabsContent>
+              </Tabs.Content>
             ))}
           </div>
-        </Tabs>
+        </Tabs.Root>
       </div>
     </motion.section>
   );
