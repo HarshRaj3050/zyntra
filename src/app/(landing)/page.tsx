@@ -19,7 +19,7 @@ const HomePage = () => {
       {/* Flowing Section */}
       <ScrollZoomSection>
         <div className="flex flex-col justify-center h-full">
-          <div className="flex flex-col items-start justify-center lg:px-[10vw] px-2 mt-[10vh] mb-5">
+          <div className="flex flex-col items-center justify-center lg:px-[10vw] px-2 mt-[10vh] mb-5">
             <h1 className="lg:text-6xl text-4xl font-bold text-center">
               Monetize Your Creativity, Your Way
             </h1>
@@ -36,7 +36,7 @@ const HomePage = () => {
       </ScrollZoomSection>
 
       {/* Free Tools Section */}
-      <div className="relative isolate h-auto lg:h-dvh  text-white">
+      <div className="relative isolate min-h-dvh text-white">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 z-0"
@@ -44,7 +44,7 @@ const HomePage = () => {
           <BackgroundBlue />
         </div>
 
-        <div className="relative z-10">
+        <div className="relative z-10 flex min-h-dvh flex-col">
           <FreeTools />
         </div>
       </div>

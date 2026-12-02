@@ -68,23 +68,23 @@ function DemoContent(props: Partial<typeof settings> = {}) {
           className="absolute inset-x-[-20%] bottom-0 h-[110dvh]"
           style={{
             opacity: "calc(0.08 + var(--form) * 0.92)",
-            translate: "0 calc((1 - var(--form)) * 18svh)",
+            translate: "0 calc((1 - var(--form)) * 18dvh)",
           }}
         >
           <div className="absolute inset-0 bg-[radial-gradient(55%_62%_at_50%_100%,#dfe7ff_0%,#7d9bff_16%,#2f63ff_32%,#0a45ff_46%,#0a2a9e_64%,#071547_82%,transparent_96%)]" />
         </div>
         <div
-          className="absolute inset-x-0 bottom-0 h-[24svh] bg-[linear-gradient(180deg,rgba(255,255,255,0)_0%,rgba(255,255,255,0.1)_25%,rgba(255,255,255,0.4)_55%,rgba(255,255,255,0.85)_82%,#fff_100%)]"
+          className="absolute inset-x-0 bottom-0 h-[24dvh] bg-[linear-gradient(180deg,rgba(255,255,255,0)_0%,rgba(255,255,255,0.1)_25%,rgba(255,255,255,0.4)_55%,rgba(255,255,255,0.85)_82%,#fff_100%)]"
           style={{ opacity: "clamp(0, (var(--form) - 0.6) * 2.5, 1)" }}
         />
         {/* The hero line: rises in on load, then lifts, blurs and fades as the first card starts to come up. */}
-        <div className="pointer-events-none absolute inset-0 flex items-center justify-center px-5 pb-[6svh] text-center">
+        <div className="pointer-events-none absolute inset-0 flex items-center justify-center px-5 pb-[6dvh] text-center">
           <Rise>
             <h2
               className="text-[clamp(2.4rem,6vw,4.5rem)] leading-[1.02] font-medium tracking-[-0.035em] text-balance"
               style={{
                 opacity: "clamp(0, 1 - (var(--p) - 0.01) * 11, 1)",
-                translate: "0 calc(clamp(0, var(--p) - 0.01, 0.1) * -60svh)",
+                translate: "0 calc(clamp(0, var(--p) - 0.01, 0.1) * -60dvh)",
                 filter: "blur(calc(clamp(0, var(--p) - 0.01, 0.1) * 60px))",
               }}
             >
@@ -111,7 +111,7 @@ function DemoContent(props: Partial<typeof settings> = {}) {
 /** The demo in its own colours, filling the frame. */
 export default function Demo(props: Partial<typeof settings> = {}) {
   return (
-    <div className="min-h-svh w-full" style={{ background: "#040a26" }}>
+    <div className="min-h-dvh w-full" style={{ background: "#040a26" }}>
       <DemoContent {...props} />
     </div>
   );

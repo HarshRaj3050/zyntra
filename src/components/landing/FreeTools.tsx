@@ -161,9 +161,9 @@ const FreeTools = ({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.2 }}
       transition={{ duration: 0.7, ease: "easeInOut" }}
-      className="min-h-full w-full bg-[#0d0d0d] px-4 pt-24 pb-20 text-white sm:px-8 sm:py-14 lg:px-[6.4vw] lg:py-16"
+      className="my-auto flex w-full items-center px-4 pt-24 pb-20 text-white sm:px-8 sm:py-14 lg:px-[6.4vw] lg:py-0"
     >
-      <div className="mx-auto w-full max-w-[1440px]">
+      <div className="mx-auto w-full max-w-360">
         <div className="flex flex-col items-start gap-1">
           <h2 className="text-lg font-semibold text-white/85 sm:text-2xl">
             {heading}
@@ -184,7 +184,7 @@ const FreeTools = ({
               <Tabs.Trigger
                 key={tab.value}
                 value={tab.value}
-                className="group flex min-w-0 flex-1 flex-col items-center justify-center gap-2 border-x-0 border-t-0 border-b-2 border-transparent px-1 py-3 text-center text-xs font-semibold leading-tight text-white/60 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white data-[state=active]:border-b-white data-[state=active]:text-white sm:min-w-max sm:flex-none sm:flex-row sm:gap-3 sm:px-3 sm:py-4 sm:text-left sm:text-base"
+                className="group flex min-w-0 flex-1 flex-col items-center justify-center gap-2 border-x-0 border-t-0 border-b-2 border-transparent px-1 py-3 text-center text-xs font-semibold leading-tight text-white/60 transition-colors hover:text-white focus-visible:outline-none data-[state=active]:border-b-white data-[state=active]:text-white sm:min-w-max sm:flex-none sm:flex-row sm:gap-3 sm:px-3 sm:py-4 sm:text-left sm:text-base"
               >
                 <span className="flex size-11 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.06] text-white/60 transition-colors group-data-[state=active]:border-white group-data-[state=active]:bg-white group-data-[state=active]:text-black sm:size-10">
                   {tab.icon}
