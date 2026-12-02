@@ -1,9 +1,7 @@
-import { DuoSection } from "@/components/landing/DuoSection";
 import HeroSection from "@/components/landing/HeroSection";
 import Flowing from "@/components/landing/Flowing";
 import FreeTools from "@/components/landing/FreeTools";
 import { BackgroundBlue } from "@/components/landing/ui/Background-blue";
-import ShaderBackground from "@/components/landing/ui/ShaderBackground";
 import Card from "@/components/landing/Card";
 import { ScrollZoomSection } from "@/components/landing/ScrollZoomSection";
 
@@ -20,28 +18,35 @@ const HomePage = () => {
 
       {/* Flowing Section */}
       <ScrollZoomSection>
-        <div className="flex flex-col items-center lg:px-[10vw] px-2 mt-[10vh] mb-5">
-          <h1 className="lg:text-6xl text-4xl font-bold text-center">
-            Monetize Your Creativity, Your Way
-          </h1>
-          <p className="text-center lg:text-lg text-md mt-4 text-gray-400 lg:px-10">
-            Turn your skills, knowledge, and creativity into valuable offerings.
-            Host exclusive meetings and webinars, sell digital products, offer
-            personalized packages, and build recurring income through
-            memberships—all in one place.
-          </p>
-        </div>
+        <div className="flex flex-col justify-center h-full">
+          <div className="flex flex-col items-start justify-center lg:px-[10vw] px-2 mt-[10vh] mb-5">
+            <h1 className="lg:text-6xl text-4xl font-bold text-center">
+              Monetize Your Creativity, Your Way
+            </h1>
+            <p className="text-center lg:text-lg text-md mt-4 text-gray-400 lg:px-10">
+              Turn your skills, knowledge, and creativity into valuable
+              offerings. Host exclusive meetings and webinars, sell digital
+              products, offer personalized packages, and build recurring income
+              through memberships—all in one place.
+            </p>
+          </div>
 
-        <Flowing />
+          <Flowing />
+        </div>
       </ScrollZoomSection>
 
       {/* Free Tools Section */}
       <div className="relative isolate h-auto lg:h-dvh  text-white">
-        <div className="absolute inset-0 h-full">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 z-0"
+        >
           <BackgroundBlue />
         </div>
 
-        <FreeTools />
+        <div className="relative z-10">
+          <FreeTools />
+        </div>
       </div>
     </>
   );

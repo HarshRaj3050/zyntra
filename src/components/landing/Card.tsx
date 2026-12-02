@@ -65,7 +65,7 @@ function DemoContent(props: Partial<typeof settings> = {}) {
         {/* A night band: a blue bloom rises from below as the cards land, and the foot fades to the white page. */}
         <div className="absolute inset-0 bg-[#040a26]" />
         <div
-          className="absolute inset-x-[-20%] bottom-0 h-[110svh]"
+          className="absolute inset-x-[-20%] bottom-0 h-[110dvh]"
           style={{
             opacity: "calc(0.08 + var(--form) * 0.92)",
             translate: "0 calc((1 - var(--form)) * 18svh)",
