@@ -4,7 +4,6 @@ import type { ReactNode } from "react";
 
 import { CardDeal, type DealCard } from "@/components/landing/ui/Card-deal";
 import { DuoSection } from "./DuoSection";
-import { main } from "motion/react-m";
 
 const settings = {
   tint: "#0a45ff",
@@ -43,12 +42,12 @@ const CARDS: DealCard[] = ITEMS.map((c) => ({
   content: (
     // The card is the container and the padding sits inside, so cqw measures the whole card.
     // Coloured through the --deal-* variables, so the copy filled with the light gets white type on blue.
-    <div className="h-full w-full bg-[var(--deal-bg,#fff)] text-[var(--deal-ink,#0a0a0b)] [container-type:size]">
+    <div className="h-full w-full bg-(--deal-bg,#fff) text-(--deal-ink,#0a0a0b) @container-size">
       <div className="flex h-full flex-col justify-between p-[6cqw]">
         <span className="text-[8cqw] leading-none font-medium tracking-[-0.03em]">
           {c.title}
         </span>
-        <span className="max-w-[62%] text-[3.8cqw] leading-[1.3] text-[var(--deal-mute,#6e6e73)]">
+        <span className="max-w-[62%] text-[3.8cqw] leading-[1.3] text-(--deal-mute,#6e6e73)">
           {c.line}
         </span>
       </div>
