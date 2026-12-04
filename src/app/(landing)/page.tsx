@@ -4,6 +4,7 @@ import FreeTools from "@/components/landing/FreeTools";
 import { BackgroundBlue } from "@/components/landing/ui/Background-blue";
 import Card from "@/components/landing/Card";
 import { ScrollZoomSection } from "@/components/landing/ScrollZoomSection";
+import LovedByCreators from "@/components/landing/LovedByCreators";
 
 const HomePage = () => {
   return (
@@ -48,6 +49,8 @@ const HomePage = () => {
           <FreeTools />
         </div>
       </div>
+
+      <LovedByCreators />
     </>
   );
 };
