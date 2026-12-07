@@ -5,6 +5,7 @@ import { BackgroundBlue } from "@/components/landing/ui/Background-blue";
 import Card from "@/components/landing/Card";
 import { ScrollZoomSection } from "@/components/landing/ScrollZoomSection";
 import LovedByCreators from "@/components/landing/LovedByCreators";
+import FrequentlyAskedQuestions from "@/components/landing/FrequentlyAskedQuestions";
 
 const HomePage = () => {
   return (
@@ -51,6 +52,14 @@ const HomePage = () => {
       </div>
 
       <LovedByCreators />
+
+      {/* Frequently Asked Questions */}
+      <FrequentlyAskedQuestions />
+
+
+      {/* Footer Section */}
+
+      
     </>
   );
 };
