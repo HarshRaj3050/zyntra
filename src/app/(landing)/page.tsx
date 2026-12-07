@@ -1,3 +1,5 @@
+"use client";
+
 import HeroSection from "@/components/landing/HeroSection";
 import Flowing from "@/components/landing/Flowing";
 import FreeTools from "@/components/landing/FreeTools";
@@ -6,6 +8,8 @@ import Card from "@/components/landing/Card";
 import { ScrollZoomSection } from "@/components/landing/ScrollZoomSection";
 import LovedByCreators from "@/components/landing/LovedByCreators";
 import FrequentlyAskedQuestions from "@/components/landing/FrequentlyAskedQuestions";
+import CreatorCtaBanner from "@/components/landing/CreatorCtaBanner";
+import Footer from "@/components/landing/Footer";
 
 const HomePage = () => {
   return (
@@ -57,9 +61,41 @@ const HomePage = () => {
       <FrequentlyAskedQuestions />
 
 
-      {/* Footer Section */}
+      {/* Footer Section  */}
+      <CreatorCtaBanner />
 
-      
+      <Footer
+        name="Zyntra"
+        year={2026}
+        description="One ecosystem for creators, brands, and communities to connect, collaborate, and grow."
+        className="border-t border-white/10 bg-[#101010] text-white"
+        columns={[
+          {
+            title: "Explore",
+            links: [
+              { label: "Home", href: "/" },
+              { label: "About", href: "/about" },
+              { label: "Pricing", href: "/prices" },
+            ],
+          },
+          {
+            title: "Community",
+            links: [
+              { label: "Creators", href: "/" },
+              { label: "Users", href: "/user" },
+              { label: "Brands", href: "/brand" },
+            ],
+          },
+          {
+            title: "Account",
+            links: [
+              { label: "Sign up", href: "/auth/signup" },
+              { label: "Log in", href: "/auth/login" },
+            ],
+          },
+        ]}
+      />
+
     </>
   );
 };

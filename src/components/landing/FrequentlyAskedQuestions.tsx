@@ -148,17 +148,55 @@ const FrequentlyAskedQuestions = () => {
         ))}
       </div>
 
-      <div className="relative mx-auto flex w-full max-w-2xl flex-col items-center">
-        <header className="mb-10 text-center sm:mb-12">
+      <motion.div
+        className="relative mx-auto flex w-full max-w-2xl flex-col items-center"
+        variants={{
+          hidden: {},
+          visible: {
+            transition: { staggerChildren: reduceMotion ? 0 : 0.12 },
+          },
+        }}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.2 }}
+      >
+        <motion.header
+          className="mb-10 text-center sm:mb-12"
+          variants={{
+            hidden: {
+              opacity: reduceMotion ? 1 : 0,
+              y: reduceMotion ? 0 : 42,
+            },
+            visible: {
+              opacity: 1,
+              y: 0,
+              transition: {
+                duration: reduceMotion ? 0 : 0.5,
+                ease: "easeInOut",
+              },
+            },
+          }}
+        >
           <p className="text-lg font-semibold text-zinc-300 sm:text-xl">
             Frequently asked questions
           </p>
           <h2 className="text-4xl font-black italic leading-tight tracking-tight text-white sm:text-5xl">
             What you should know
           </h2>
-        </header>
+        </motion.header>
 
-        <div className="w-full space-y-2.5">
+        <motion.div
+          className="w-full space-y-2.5"
+          variants={{
+            hidden: {},
+            visible: {
+              transition: { staggerChildren: reduceMotion ? 0 : 0.12 },
+            },
+          }}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+        >
           {questions.map(({ question, answer }, index) => {
             const isOpen = openQuestion === index;
             const questionId = `faq-question-${index}`;
@@ -172,6 +210,20 @@ const FrequentlyAskedQuestions = () => {
                   layout: {
                     duration: reduceMotion ? 0 : 0.3,
                     ease: "easeInOut",
+                  },
+                }}
+                variants={{
+                  hidden: {
+                    opacity: reduceMotion ? 1 : 0,
+                    y: reduceMotion ? 0 : 32,
+                  },
+                  visible: {
+                    opacity: 1,
+                    y: 0,
+                    transition: {
+                      duration: reduceMotion ? 0 : 0.5,
+                      ease: "easeInOut",
+                    },
                   },
                 }}
                 className={`overflow-hidden rounded-2xl border transition-colors duration-300 ${
@@ -228,8 +280,8 @@ const FrequentlyAskedQuestions = () => {
               </motion.div>
             );
           })}
-        </div>
-      </div>
+        </motion.div>
+      </motion.div>
     </motion.section>
   );
 };
