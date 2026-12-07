@@ -18,7 +18,7 @@ const revealInSequence = {
 
 const LovedByCreators = () => {
   return (
-    <section className="relative isolate min-h-dvh text-white">
+    <section className="relative isolate min-h-svh text-white">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 z-0"
@@ -27,7 +27,7 @@ const LovedByCreators = () => {
       </div>
 
       <motion.div
-        className="relative z-10 flex min-h-dvh h-auto w-full flex-col items-center justify-center sm:mt-20 2xl:mt-0"
+        className="relative z-10 flex min-h-svh h-auto w-full flex-col items-center justify-center sm:mt-20 2xl:mt-0"
         variants={revealInSequence}
         initial="hidden"
         whileInView="visible"

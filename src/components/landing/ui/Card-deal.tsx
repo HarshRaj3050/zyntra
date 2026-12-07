@@ -220,7 +220,7 @@ export function CardDeal({
         el.style.margin = `${-size.h / 2}px 0 0 ${-w / 2}px`;
       });
       pane.style.perspective = `${Math.max(900, W * 1.1)}px`;
-      sec.style.height = `calc(${length} * 100dvh + ${Math.round(overflow * 1.6)}px)`;
+      sec.style.height = `calc(${length} * 100svh + ${Math.round(overflow * 1.6)}px)`;
     };
 
     const frame = (now: number) => {
@@ -346,11 +346,11 @@ export function CardDeal({
     <section
       ref={section}
       className={`relative ${className}`}
-      style={{ height: `calc(${length} * 100dvh)` }}
+      style={{ height: `calc(${length} * 100svh)` }}
     >
       <div
         ref={panel}
-        className="sticky top-0 h-dvh overflow-hidden"
+        className="sticky top-0 h-svh overflow-hidden"
         style={
           {
             "--tint": tint,

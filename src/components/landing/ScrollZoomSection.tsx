@@ -31,7 +31,7 @@ export function ScrollZoomSection({
   return (
     <motion.section
       ref={sectionRef}
-      className="lg:h-dvh h-auto bg-[#0E0E0E] text-white"
+      className="lg:h-svh h-auto bg-[#0E0E0E] text-white"
       style={{
         marginInline: shouldReduceMotion ? 0 : margin,
         borderTopLeftRadius: shouldReduceMotion ? 0 : borderRadius,

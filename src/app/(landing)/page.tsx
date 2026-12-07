@@ -1,5 +1,3 @@
-"use client";
-
 import HeroSection from "@/components/landing/HeroSection";
 import Flowing from "@/components/landing/Flowing";
 import FreeTools from "@/components/landing/FreeTools";
@@ -14,9 +12,7 @@ import Footer from "@/components/landing/Footer";
 const HomePage = () => {
   return (
     <>
-      <div className="h-dvh">
-        <HeroSection />
-      </div>
+      <HeroSection />
 
       <div>
         <Card />
@@ -25,7 +21,7 @@ const HomePage = () => {
       {/* Flowing Section */}
       <ScrollZoomSection>
         <div className="flex flex-col justify-center h-full">
-          <div className="flex flex-col items-center justify-center lg:px-[10vw] px-2 mt-[10vh] mb-5">
+          <div className="flex flex-col items-center justify-center lg:px-[10vw] px-2 mt-[10svh] mb-5">
             <h1 className="lg:text-6xl text-4xl font-bold text-center">
               Monetize Your Creativity, Your Way
             </h1>
@@ -42,7 +38,7 @@ const HomePage = () => {
       </ScrollZoomSection>
 
       {/* Free Tools Section */}
-      <div className="relative isolate min-h-dvh text-white">
+      <div className="relative isolate min-h-svh text-white">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 z-0"
@@ -50,7 +46,7 @@ const HomePage = () => {
           <BackgroundBlue />
         </div>
 
-        <div className="relative z-10 flex min-h-dvh flex-col">
+        <div className="relative z-10 flex min-h-svh flex-col">
           <FreeTools />
         </div>
       </div>

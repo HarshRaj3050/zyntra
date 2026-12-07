@@ -9,9 +9,9 @@ import { cn } from "@/lib/utils";
 
 export default function SignupPage() {
   return (
-    <div className="grid h-svh overflow-hidden lg:grid-cols-[45%_55%]">
+    <div className="grid min-h-svh lg:h-svh lg:overflow-hidden lg:grid-cols-[45%_55%]">
       {/* Left Side */}
-      <div className="flex h-full flex-col gap-4 overflow-y-auto p-6 md:p-10 scrollbar-hide bg-[#FAF9F6]">
+      <div className="flex min-h-svh flex-col gap-4 p-6 md:p-10 scrollbar-hide bg-[#FAF9F6] lg:h-full lg:min-h-0 lg:overflow-y-auto">
         <div className="flex justify-center gap-2 md:justify-start">
           <a
             href={siteConfig.url}
@@ -37,7 +37,7 @@ export default function SignupPage() {
         {/* right box */}
         <div className="relative hidden overflow-hidden lg:block">
         {/* Background */}
-        <div className="relative h-dvh w-full bg-blue-700">
+        <div className="relative h-svh w-full bg-blue-700">
           <div
             className="absolute inset-0"
             style={{

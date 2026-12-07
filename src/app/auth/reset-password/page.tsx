@@ -227,7 +227,7 @@ export default function ResetPasswordForm({
 
         <div className="relative hidden overflow-hidden lg:block">
           {/* Background */}
-          <div className="relative h-dvh w-full bg-blue-700">
+          <div className="relative h-svh w-full bg-blue-700">
             <div
               className="absolute inset-0"
               style={{

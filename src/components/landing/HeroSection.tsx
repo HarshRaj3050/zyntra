@@ -5,7 +5,7 @@ import HeroText from "../../components/landing/ui/Hero-shutter-text";
 
 const HeroSection = () => {
   return (
-    <main className="h-dvh w-full">
+    <main className="h-svh w-full">
       <div className="h-[55%] w-full overflow-hidden bg-white dark:bg-zinc-950">
         <HeroText />
       </div>

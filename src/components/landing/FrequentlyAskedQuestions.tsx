@@ -132,7 +132,7 @@ const FrequentlyAskedQuestions = () => {
   return (
     <motion.section
       ref={sectionRef}
-      className="relative isolate min-h-dvh overflow-hidden bg-[#0E0E0E] px-4 py-20 text-white sm:px-6 sm:py-24"
+      className="relative isolate min-h-svh overflow-hidden bg-[#0E0E0E] px-4 py-20 text-white sm:px-6 sm:py-24"
     >
       <div
         aria-hidden="true"
