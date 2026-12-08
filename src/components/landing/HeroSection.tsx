@@ -6,27 +6,27 @@ import HeroText from "../../components/landing/ui/Hero-shutter-text";
 const HeroSection = () => {
   return (
     <main className="h-svh w-full">
-      <div className="h-[55%] w-full overflow-hidden bg-white dark:bg-zinc-950">
+      <div className="h-[50%] w-full overflow-hidden bg-white dark:bg-zinc-950">
         <HeroText />
       </div>
 
       {/* hero-section bottom*/}
-      <div className="relative flex h-[45%] w-full overflow-hidden bg-blue-700/75 ">
+      <div className="relative flex h-[50%] w-full overflow-hidden bg-blue-700/75 ">
         <div className="absolute inset-0">
           <Image
-            src="/images/landing/hero-section-bottom.png"
+            src="/images/landing/hero-bottom.png"
             alt=""
             fill
             sizes="100vw"
-            className="object-cover"
+            className="object-cover object-bottom"
           />
         </div>
         <div className="relative z-10 w-full lg:w-1/2 md:p-10 p-5">
           <div className="flex flex-col justify-center h-full">
             <p className="lg:text-[1.5rem] text-[1rem] leading-relaxed text-white">
-              Offer calls, CV reviews, guides and courses from one page at
-              zyntra.in/yourname. Share the link with the people who ask. Zyntra
-              handles the booking, the payment and the reminders.
+              Offer gaming sessions, coaching, game guides and exclusive courses
+              from one page at zyntra.in/yourname. Share your link with your
+              gaming community. Zyntra handles bookings, payments and reminders.
             </p>
             <p className="lg:text-[1.25rem] text-[1rem] text-gray-300 lg:py-6 py-4">
               Free to start. No card needed.

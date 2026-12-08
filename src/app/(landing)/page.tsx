@@ -18,7 +18,7 @@ const HomePage = () => {
         <Card />
       </div>
 
-      {/* Flowing Section */}
+      {/* Monetize Section */}
       <ScrollZoomSection>
         <div className="flex flex-col justify-center h-full">
           <div className="flex flex-col items-center justify-center lg:px-[10vw] px-2 mt-[10svh] mb-5">

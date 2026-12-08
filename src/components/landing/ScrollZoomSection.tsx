@@ -25,8 +25,8 @@ export function ScrollZoomSection({
     return () => mediaQuery.removeEventListener("change", updateMobileMargin);
   }, []);
 
-  const margin = useTransform(scrollYProgress, [0, 1], [mobileMargin ? 20 : 80, 0]);
-  const borderRadius = useTransform(scrollYProgress, [0, 1], [32, 0]);
+  const margin = useTransform(scrollYProgress, [0, 0.95], [mobileMargin ? 20 : 80, 0]);
+  const borderRadius = useTransform(scrollYProgress, [0, 0.95], [32, 0]);
 
   return (
     <motion.section

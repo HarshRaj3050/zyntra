@@ -40,8 +40,8 @@ export function DuoSection() {
 
   return (
     <>
-      <div className="relative">
-        <div ref={sectionRef} className="z-0 relative flex justify-center items-center">
+      <div className="relative w-full">
+        <div ref={sectionRef} className="z-0 relative flex justify-center items-center  w-full">
           
           <motion.h3
             initial={{ opacity: 0, y: 40 }}

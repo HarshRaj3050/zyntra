@@ -124,7 +124,7 @@ export default function LandingNavbar() {
                 </NavigationMenuContent>
               </NavigationMenuItem>
               <NavigationMenuItem className="hidden md:flex">
-                <NavigationMenuTrigger>Components</NavigationMenuTrigger>
+                <NavigationMenuTrigger>Products</NavigationMenuTrigger>
                 <NavigationMenuContent>
                   <ul className="grid w-100 gap-2 md:w-125 md:grid-cols-2 lg:w-150">
                     {components.map((component) => (
@@ -140,7 +140,7 @@ export default function LandingNavbar() {
                 </NavigationMenuContent>
               </NavigationMenuItem>
               <NavigationMenuItem>
-                <NavigationMenuTrigger>With Icon</NavigationMenuTrigger>
+                <NavigationMenuTrigger>Use Cases</NavigationMenuTrigger>
                 <NavigationMenuContent>
                   <ul className="grid w-50">
                     <li>
@@ -149,21 +149,21 @@ export default function LandingNavbar() {
                         className="flex-row items-center gap-2"
                       >
                         <CircleAlertIcon />
-                        Backlog
+                        BGMI
                       </NavigationMenuLink>
                       <NavigationMenuLink
                         href="#"
                         className="flex-row items-center gap-2"
                       >
                         <CircleDashedIcon />
-                        To Do
+                        Wuthering Waves
                       </NavigationMenuLink>
                       <NavigationMenuLink
                         href="#"
                         className="flex-row items-center gap-2"
                       >
                         <CircleCheckIcon />
-                        Done
+                        Valorant
                       </NavigationMenuLink>
                     </li>
                   </ul>
