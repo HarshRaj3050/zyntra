@@ -37,7 +37,7 @@ const HomePage = () => {
         </div>
       </ScrollZoomSection>
 
-      {/* Free Tools Section */}
+      {/* Free Tools Section */}2
       <div className="relative isolate min-h-svh text-white">
         <div
           aria-hidden="true"

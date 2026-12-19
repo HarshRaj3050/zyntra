@@ -43,5 +43,6 @@ next-env.d.ts
 #prisma 
 prisma
 prisma/migrations
+supabase
 
 /src/generated/prisma
