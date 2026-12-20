@@ -76,7 +76,7 @@ const modeItems = [
   },
   {
     title: "User Mode",
-    href: "/user",
+    href: "/users",
     description: "Explore & interact with the platform functionalities.",
   },
   {
