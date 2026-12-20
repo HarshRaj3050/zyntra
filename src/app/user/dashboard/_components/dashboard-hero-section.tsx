@@ -60,7 +60,7 @@ export function DashboardHeroSection() {
 
   return (
     <section className="grid gap-3 lg:grid-cols-[minmax(0,7fr)_minmax(280px,3fr)]">
-      <div className="@container relative flex min-h-[280px] overflow-hidden rounded-3xl bg-gradient-to-br from-[#a92b0b] via-[#e84b14] to-[#211d1c] p-6 text-white sm:min-h-[300px] sm:p-8">
+      <div className="@container relative flex min-h-70 overflow-hidden rounded-3xl bg-linear-to-br from-[#a92b0b] via-[#e84b14] to-[#211d1c] p-6 text-white sm:min-h-75 sm:p-8">
         <div
           aria-hidden="true"
           className="absolute bottom-0 right-0 top-4 hidden w-[45%] @min-[700px]:block"
@@ -104,10 +104,10 @@ export function DashboardHeroSection() {
           </Link>
         </div>
       </div>
-      <div className="relative flex min-h-[280px] flex-col justify-between overflow-hidden rounded-3xl bg-[#171717] p-6 text-white sm:min-h-[300px] sm:p-7">
+      <div className="relative flex min-h-70 flex-col justify-between overflow-hidden rounded-3xl bg-[#171717] p-6 text-white sm:min-h-75 sm:p-7">
         <div
           aria-hidden="true"
-          className="absolute -right-10 -top-10 size-40 rounded-full bg-white/[0.04]"
+          className="absolute -right-10 -top-10 size-40 rounded-full bg-white/4"
         />
         <div className="relative">
           <div className="mb-5 flex size-11 items-center justify-center rounded-full bg-white/10">
